@@ -14,9 +14,9 @@ Después de mi [Proyecto de Fin de Grado](https://github.com/nita-13/Proyecto-Fi
 
 *(Esta lista irá creciendo a medida que surjan nuevas ideas o necesidades.)*
 
-### Versión 1.0 - El punto de partida ![Badge en Desarollo](https://img.shields.io/badge/STATUS-EN%20DESAROLLO-green)
+### Versión 1.0 - El punto de partida ![Badge en Desarrollo](https://img.shields.io/badge/STATUS-EN%20DESARROLLO-green)
 El objetivo es tener una base para poder coger citas:
-* Base de datos para usuarios, masacotas y citas
+* Base de datos para usuarios, mascotas y citas
 * Registro e inicio de sesión
 * Perfil de mascota asociado al cliente
 * Solicitud de citas
