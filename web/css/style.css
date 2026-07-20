@@ -1,0 +1,127 @@
+/* Root variables for main colors and backgrounds */
+:root {
+    --primary: #FF7BAC;
+    --secondary: #2DD4BF;
+    --light-bg: #fff;
+    --table-bg: #f6faff;
+}
+
+/* Reset margin, padding, and set box-sizing for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Main body style with text color and background */
+body {
+    color: #333;
+    min-height: 100vh;
+    line-height: 1.5;
+    background: var(--light-bg);
+}
+
+/* Container with rounded corners, shadow, and centered */
+.container {
+    border-radius: 12px;
+    box-shadow: 0 4px 24px 0 rgba(40,40,40,0.13);
+    max-width: 750px;
+    margin: 2em auto;
+    padding: 2em;
+    width: 90%;
+    background: var(--light-bg);
+    text-align: center;
+}
+
+/* Full-width form */
+form {
+    width: 100%;
+}
+
+/* Label styling for forms */
+label {
+    display: block;
+    margin-bottom: 0.3em;
+    text-align: left;
+    font-weight: 500;
+}
+
+/* Base font for form controls */
+input, select, textarea, button {
+    font-family: inherit;
+    font-size: 1em;
+}
+
+/* Form controls: text, email, password, selects, textarea */
+input[type="text"], input[type="email"], input[type="password"], select, textarea {
+    width: 100%;
+    padding: 0.7em;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    margin-bottom: 1.2em;
+    background: #f9f9f9;
+    box-sizing: border-box;
+}
+
+/* Button style for all buttons */
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 0.7em 0;
+    width: 100%;
+    font-size: 1.12em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+/* All links transition color on hover */
+a {
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+/* Table setup: full width, collapsed borders */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Table cells padding and alignment */
+th, td {
+    padding: 0.7em;
+    text-align: left;
+}
+
+/* Table row border */
+tr {
+    border-bottom: 1px solid #eee;
+}
+
+/* Table headers font weight */
+th {
+    font-weight: 700;
+}
+
+/* Styles for error and success messages */
+.error, .success {
+    border-radius: 6px;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    font-size: 0.97em;
+    color: #fff;
+}
+
+/* Back link section at bottom of page */
+.back {
+    text-align: center;
+    margin-top: 2em;
+}
+
+/* Responsive adjustments for small screens */
+@media (max-width: 500px) {
+    .container {
+        padding: 1.3rem 0.5rem;
+    }
+}
