@@ -1,8 +1,8 @@
 <?php
-define("DB_HOST", "localhost");
+define("DB_HOST", "bbdd");
 define("DB_NAME", "tienda");
-define("DB_USER", "user");
-define("DB_PASSWORD", "H1pot3n5u4");
+define("DB_USER", "root");
+define("DB_PASSWORD", "12345678");
 
 function connect() {
     $options = array(PDO::MYSQL_ATTR_INIT_COMMAND => 'SET NAMES utf8mb4');

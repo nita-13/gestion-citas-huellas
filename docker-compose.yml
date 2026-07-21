@@ -1,0 +1,25 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: bbdd
+    environment:
+      MYSQL_ROOT_PASSWORD: 12345678
+      MYSQL_DATABASE: tienda
+    ports:
+      - "3307:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./BBDD/tienda.sql:/docker-entrypoint-initdb.d/init.sql
+  
+  web:
+    image: webdevops/php-apache:8.0
+    container_name: web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./web:/app    
+    environment:
+      - WEB_DOCUMENT_ROOT=/app
+
+volumes:
+  db_data:
