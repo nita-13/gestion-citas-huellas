@@ -1,0 +1,59 @@
+/* Gradient background for login/register pages and center content */
+body {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Common style for form containers */
+.container, .login-container, .form-container {
+    background: var(--light-bg);
+    border-radius: 18px;
+    box-shadow: 0 4px 24px 0 rgba(40,40,40,0.13);
+    padding: 2.5rem 2rem 2rem 2rem;
+    max-width: 370px;
+    width: 90%;
+    text-align: center;
+}
+
+/* Title styles for forms and welcome boxes */
+.form-title, .welcome-title {
+    font-size: 1.7rem;
+    color: var(--primary);
+    margin-bottom: 0.4em;
+    font-weight: 700;
+}
+
+/* Subtitle style under main title */
+.subtitle {
+    font-size: 1.13rem;
+    color: var(--secondary);
+    margin-bottom: 2em;
+    font-weight: 500;
+}
+
+/* Error and success message backgrounds */
+.error {
+    background: var(--primary);
+}
+.success {
+    background: var(--secondary);
+}
+
+/* Submit and login button styles */
+button[type="submit"], .login-button {
+    background: var(--primary);
+    color: #fff;
+}
+button[type="submit"]:hover, .login-button:hover {
+    background: #e0659b;
+}
+
+/* Style for login and register links */
+.login-link, .register-link {
+    color: var(--secondary);
+}
+.login-link:hover, .register-link:hover {
+    text-decoration: underline;
+}

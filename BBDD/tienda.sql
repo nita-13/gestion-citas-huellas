@@ -31,7 +31,7 @@ CREATE TABLE `animal` (
   `comentarios` text,
   PRIMARY KEY (`idanimal`),
   UNIQUE KEY `idanimal_UNIQUE` (`idanimal`),
-  UNIQUE KEY `id_cliente_UNIQUE` (`id_cliente`),
+  UNIQUE KEY `id_cliente` (`id_cliente`),
   CONSTRAINT `fk_animal_cliente` FOREIGN KEY (`id_cliente`) REFERENCES `cliente` (`idcliente`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;

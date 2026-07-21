@@ -1,0 +1,178 @@
+/* Root variables for admin dashboard theme */
+:root {
+    --primary: #FF7BAC;
+    --secondary: #2DD4BF;
+    --bg-light: #f6faff;
+}
+
+/* Main background for admin pages */
+body {
+    background: var(--bg-light);
+}
+
+/* Dashboard layout using flex */
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar with gradient background and vertical layout */
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
+    color: #fff;
+    padding: 2rem 1rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 2px 0 10px rgba(40,40,40,0.07);
+}
+
+/* Sidebar images (logo/avatar) */
+img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 2vh;
+}
+
+/* Navigation section in sidebar */
+.nav-section {
+    width: 100%;
+    margin-bottom: 1em;
+}
+
+/* Collapsible navigation category button */
+.nav-category {
+    cursor: pointer;
+    padding: 0.8em 1em 0.8em 0.2em;
+    font-weight: 600;
+    color: #fff;
+    background: rgba(255,255,255,0.09);
+    border: none;
+    outline: none;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.04em;
+    border-radius: 9px;
+    margin-bottom: 0.2em;
+    transition: background 0.14s;
+}
+
+/* Open or hover state for navigation category */
+.nav-category.open, .nav-category:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+/* Arrow icon transition for collapsible category */
+.nav-arrow {
+    transition: transform 0.2s;
+}
+.nav-category.open .nav-arrow {
+    transform: rotate(90deg);
+}
+
+/* Collapsible navigation links container */
+.nav-links {
+    max-height: 0;
+    overflow: hidden;
+    background: rgba(255,255,255,0.09);
+    border-radius: 8px;
+    transition: max-height 0.3s;
+    margin-bottom: 0.3em;
+}
+
+/* Open state for collapsible navigation links */
+.nav-links.open {
+    max-height: 900px;
+    transition: max-height 0.5s;
+}
+
+/* Sidebar navigation link style */
+.nav-link {
+    display: block;
+    padding: 0.65em 1.8em;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+    border-left: 3px solid transparent;
+    transition: background 0.18s, color 0.18s, border-color 0.18s;
+    border-radius: 6px;
+}
+
+/* Active or hover state for navigation link */
+.nav-link.active, .nav-link:hover {
+    background: #fff;
+    color: var(--primary);
+    border-left: 3px solid var(--primary);
+}
+
+/* Sidebar logout section, placed at the bottom */
+.sidebar .logout {
+    margin-top: auto;
+    width: 100%;
+}
+
+/* Sidebar logout link */
+.sidebar .logout a {
+    display: block;
+    color: #fff;
+    text-align: center;
+    margin-top: 1.5em;
+    padding: 0.7em 0;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.06);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+.sidebar .logout a:hover {
+    background: #fff;
+    color: var(--secondary);
+}
+
+/* Main content area next to sidebar */
+.main-content {
+    flex: 1;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* Main header in content */
+.main-header {
+    padding: 1.3em 2em 1em 2em;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: var(--primary);
+    letter-spacing: 1px;
+}
+
+/* Main content view area */
+.view-content {
+    padding: 2em;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 900px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        flex-direction: row;
+        width: 100vw;
+        height: auto;
+        padding: 1em 0.5em;
+        box-shadow: none;
+    }
+    .nav-section {
+        width: auto;
+    }
+    .main-content {
+        padding: 0.5em;
+    }
+}
