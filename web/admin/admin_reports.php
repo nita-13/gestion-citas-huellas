@@ -6,15 +6,7 @@ $totalUsuarios = $pdo->query("SELECT COUNT(*) FROM usuario")->fetchColumn(); // 
 $totalClientes = $pdo->query("SELECT COUNT(*) FROM cliente")->fetchColumn(); // Total number of clients
 $totalCitasMes = $pdo->query("SELECT COUNT(*) FROM cita WHERE MONTH(dia) = MONTH(CURRENT_DATE()) AND YEAR(dia) = YEAR(CURRENT_DATE())")->fetchColumn(); // Total appointments this month
 ?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Reportes | Huellas</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="../css/panel-table.css"> <!-- Link to admin panel CSS -->
-</head>
-<body>
+
     <div class="container">
         <h2 class="h2-secondary">Reportes</h2>
         <p>Resumen general de la actividad en la plataforma:</p>
@@ -37,5 +29,3 @@ $totalCitasMes = $pdo->query("SELECT COUNT(*) FROM cita WHERE MONTH(dia) = MONTH
             </tr>
         </table>
     </div>
-</body>
-</html>

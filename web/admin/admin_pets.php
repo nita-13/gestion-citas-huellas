@@ -7,15 +7,7 @@ $pets = $pdo->query("
     JOIN cliente ON animal.id_cliente = cliente.idcliente
 ")->fetchAll(PDO::FETCH_ASSOC); // Fetch all pets with their owner, size, and breed
 ?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Mascotas | Huellas</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="../css/panel-table.css"> <!-- Link to admin panel CSS -->
-</head>
-<body>
+
     <div class="container">
         <h2 class="h2-secondary">Mascotas</h2>
         <p>Gestión de las mascotas de los clientes.</p>
@@ -38,5 +30,3 @@ $pets = $pdo->query("
             <?php endforeach; ?>
         </table>
     </div>
-</body>
-</html>

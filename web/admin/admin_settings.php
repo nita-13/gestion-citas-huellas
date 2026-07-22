@@ -15,15 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 // Read configurations
 $configs = $pdo->query("SELECT clave, valor FROM config ORDER BY clave")->fetchAll(PDO::FETCH_ASSOC); // Fetch all configuration key-value pairs
 ?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Configuración del Sitio | Huellas</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="../css/panel-table.css"> <!-- Link to admin panel CSS -->
-</head>
-<body>
+
     <div class="container">
         <h2 class="h2-secondary">Configuración del Sitio</h2>
         <?php if (isset($_GET['ok'])): ?>
@@ -44,5 +36,3 @@ $configs = $pdo->query("SELECT clave, valor FROM config ORDER BY clave")->fetchA
             <button type="submit">Guardar cambios</button> <!-- Save changes button -->
         </form>
     </div>
-</body>
-</html>

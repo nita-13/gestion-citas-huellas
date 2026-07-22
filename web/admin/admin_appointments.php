@@ -17,15 +17,7 @@ $appointments = $pdo->query("
     ORDER BY c.dia DESC, c.hora DESC
 ")->fetchAll(PDO::FETCH_ASSOC); // Fetch all results as an associative array
 ?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Citas | Huellas</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="../css/panel-table.css"> <!-- Link to the admin panel CSS styles -->
-</head>
-<body>
+<div class="tabla">
     <div class="container">
         <h2>Citas</h2>
         <p>Revisión y gestión de las citas agendadas en la tienda.</p>
@@ -48,5 +40,4 @@ $appointments = $pdo->query("
             <?php endforeach; ?>
         </table>
     </div>
-</body>
-</html>
+</div>

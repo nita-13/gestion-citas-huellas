@@ -1,0 +1,143 @@
+/* Root variables for owner's dashboard theme */
+:root {
+    --primary: #FF7BAC;
+    --secondary: #2DD4BF;
+    --bg-light: #f6faff;
+}
+
+/* Body with minimum height and background color */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg-light);
+    min-height: 100vh;
+}
+
+/* Flex layout for dashboard */
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar styling with gradient and column layout */
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, var(--secondary) 0%, var(--primary) 100%);
+    color: #fff;
+    padding: 2rem 1rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 2px 0 10px rgba(40,40,40,0.07);
+}
+
+/* Sidebar title style */
+.sidebar h2 {
+    margin-bottom: 2em;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Images in sidebar (such as logo/avatar) */
+img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 2vh;
+}
+
+/* Navigation links container in sidebar */
+.nav-links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+/* Sidebar navigation link style */
+.nav-link {
+    display: block;
+    padding: 0.8em 1em;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    background: rgba(255,255,255,0.08);
+    transition: background 0.2s, color 0.2s;
+}
+
+/* Navigation link: hover and active state */
+.nav-link:hover, .nav-link.active {
+    background: #fff;
+    color: var(--secondary);
+}
+
+/* Logout section in sidebar, placed at the bottom */
+.sidebar .logout {
+    margin-top: auto;
+    width: 100%;
+}
+
+/* Logout link in sidebar */
+.sidebar .logout a {
+    display: block;
+    color: #fff;
+    text-align: center;
+    margin-top: 1.5em;
+    padding: 0.7em 0;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.06);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+.sidebar .logout a:hover {
+    background: #fff;
+    color: var(--primary);
+}
+
+/* Main content area next to sidebar */
+.main-content {
+    flex: 1;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header in main content */
+.main-header {
+    padding: 1.3em 2em 1em 2em;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: var(--secondary);
+    letter-spacing: 1px;
+}
+
+/* Main view content area */
+.view-content {
+    padding: 2em;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 900px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        flex-direction: row;
+        width: 100vw;
+        height: auto;
+        padding: 1em 0.5em;
+        box-shadow: none;
+    }
+    .nav-links {
+        flex-direction: row;
+        gap: 0.5em;
+        justify-content: center;
+    }
+    .main-content {
+        padding: 0.5em;
+    }
+}

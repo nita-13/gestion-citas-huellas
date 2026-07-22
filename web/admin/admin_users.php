@@ -14,15 +14,7 @@ if (isset($_GET['edit'])) { // If editing is requested (edit parameter in the UR
     $editUser = $stmt->fetch(PDO::FETCH_ASSOC); // Fetch user info to fill the edit form
 }
 ?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Administrar Clientes</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="../css/panel-table.css"> <!-- Link to admin panel CSS -->
-</head>
-<body>
+
 <div class="container">
     <h2>Clientes</h2>
     <?php if (isset($_GET['deleted'])): ?><div class="ok">Cliente eliminado</div><?php endif; ?> <!-- Message on delete -->
@@ -82,5 +74,3 @@ if (isset($_GET['edit'])) { // If editing is requested (edit parameter in the UR
         <?php endforeach; ?>
     </table>
 </div>
-</body>
-</html>

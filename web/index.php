@@ -5,7 +5,7 @@ session_start();
 require __DIR__ . '/config/main.php';
 
 // --- MODO PRUEBA: Descomenta la siguiente línea para IR DIRECTO al dashboard ---
-header('Location: admin/dashboard.php');
+header('Location: owner/dashboard.php');
 exit;
 // --------------------------------------------------------------------------------
 

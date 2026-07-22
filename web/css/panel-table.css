@@ -40,7 +40,7 @@ td {
 }
 
 /* Download and action buttons in tables */
-.download, .button, button {
+.download, .button {
     background: var(--secondary);
     color: #fff;
     border-radius: 8px;
@@ -51,7 +51,7 @@ td {
     cursor: pointer;
     transition: background 0.2s;
 }
-.download:hover, .button:hover, button:hover {
+.download:hover, .button:hover {
     background: var(--primary);
 }
 

@@ -5,15 +5,6 @@ $pdo = connect(); // Establish a connection to the database
 // Query all clients
 $clients = $pdo->query("SELECT nombre, telefono, comentarios FROM cliente")->fetchAll(PDO::FETCH_ASSOC); // Fetch all clients as an associative array
 ?>
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <title>Clientes | Huellas</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="../css/panel-table.css"> <!-- Link to the admin panel CSS styles -->
-</head>
-<body>
     <div class="container">
         <h2>Clientes</h2>
         <p>Gestión de los clientes registrados en la tienda.</p>
@@ -32,5 +23,3 @@ $clients = $pdo->query("SELECT nombre, telefono, comentarios FROM cliente")->fet
             <?php endforeach; ?>
         </table>
     </div>
-</body>
-</html>

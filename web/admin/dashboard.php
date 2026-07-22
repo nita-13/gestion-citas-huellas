@@ -25,6 +25,7 @@ function isActive($v, $array) {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../css/style.css"> <!-- Main admin styles -->
     <link rel="stylesheet" href="../css/admin.css"> <!-- Admin-specific styles -->
+    <link rel="stylesheet" href="../css/panel-table.css"> <!-- Link to the admin panel CSS styles -->
     <script>
         // Script for navigation menu expansion/collapse (accordion effect)
         document.addEventListener("DOMContentLoaded", function() {
